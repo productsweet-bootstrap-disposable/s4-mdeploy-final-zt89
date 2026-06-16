@@ -2,7 +2,7 @@
 
 A Eleventy 3 site, bootstrapped by Product Sweet (AI6P-249).
 
-- **Live:** https://pending-first-deploy.example/
+- **Live:** https://main.dojfuxody2kjt.amplifyapp.com
 - **Framework:** Eleventy 3
 - **Hosting:** AWS Amplify (account `874373490779`)
 - **Managed by:** Product Sweet bootstrap (AI6P-249)
